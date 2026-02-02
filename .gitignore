@@ -1,0 +1,18 @@
+# OpenFOAM result directories
+[1-9]*/
+postProcessing/
+
+# Logs
+log.*
+*.log
+
+# ParaView
+*.foam
+
+# Parallel
+processor*/
+
+# Temp files
+*~
+*.bak
+*.swp
